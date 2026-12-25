@@ -1,0 +1,12 @@
+{
+  "policy_branch": "kmong-productization",
+  "policy_repo": "hibi89/hackathon-command-center-2026",
+  "policy_sha": "c4a574aed897088e49475ad3f4dd3886b77629cc",
+  "product_implementation": "NOT_STARTED",
+  "product_verification": "UNASSESSED",
+  "project": "Navier-Stokes | Fluid dynamics research and AX application ideas",
+  "repository": "hibi89/IL-LABS-Navier-Stokes",
+  "request_id": "il-labs-navier-stokes-20261225",
+  "schema_version": 1,
+  "visibility": "public"
+}
